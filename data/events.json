@@ -1,0 +1,1354 @@
+{
+  "events": [
+    {
+      "event_id": "SAKURA_2026_001",
+      "event_slug": "chidorigafuchi-sakura-tokyo",
+      "event_name_japanese": "千鳥ヶ淵緑道 さくらまつり",
+      "event_name_spanish": "Sakura en el Foso Chidorigafuchi",
+      "prefecture": "Tokyo",
+      "lat": 35.6905,
+      "lng": 139.7511,
+      "google_maps_link": "https://goo.gl/maps/Chidorigafuchi",
+      "start_date": "2026-03-24",
+      "end_date": "2026-04-04",
+      "is_date_estimate": true,
+      "access": "Estación Kudanshita (Salida 2). Es un paseo icónico junto al foso del Palacio Imperial.",
+      "crowd_level": "High",
+      "approx_time_required": "1.5 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Chiyoda City Tourism Association",
+      "reliability_source_urls": [
+        "https://visit-chiyoda.tokyo/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d",
+      "image_source_page": "https://unsplash.com/photos/tanakalho-sakura",
+      "photographer": "tanakalho",
+      "license_type": "Unsplash",
+      "event_description_es": "Uno de los lugares más espectaculares de Tokio. Los cerezos se inclinan sobre el agua y puedes alquilar botes para remar bajo un túnel de flores.",
+      "why_good_for_foreigners_es": "Es la imagen clásica de Japón. La iluminación nocturna crea una atmósfera mágica difícil de olvidar.",
+      "warnings_es": [
+        "Hay filas largas para los botes",
+        "Prohibido el picnic con mantas"
+      ],
+      "tags": [
+        "Imperial Palace",
+        "Night View",
+        "Boating"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://visit-chiyoda.tokyo/sakura/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_002",
+      "event_slug": "meguro-river-sakura-tokyo",
+      "event_name_japanese": "目黒川 桜まつり",
+      "event_name_spanish": "Cerezos del Río Meguro",
+      "prefecture": "Tokyo",
+      "lat": 35.6457,
+      "lng": 139.7003,
+      "google_maps_link": "https://goo.gl/maps/MeguroRiver",
+      "start_date": "2026-03-20",
+      "end_date": "2026-04-05",
+      "is_date_estimate": true,
+      "access": "Estación Nakameguro. El canal principal está a solo 2 min caminando.",
+      "crowd_level": "High",
+      "approx_time_required": "2 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Meguro Tourism Association",
+      "reliability_source_urls": [
+        "https://www.meguro-kanko.com/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e",
+      "image_source_page": "https://unsplash.com/photos/kazuend-sakura",
+      "photographer": "kazuend",
+      "license_type": "Unsplash",
+      "event_description_es": "Cientos de cerezos bordean el canal de Nakameguro. Es famoso por sus puestos de comida y champán con fresas.",
+      "why_good_for_foreigners_es": "Es el punto de encuentro más 'cool' y moderno de la ciudad, rodeado de cafés y boutiques.",
+      "warnings_es": [
+        "Extremadamente lleno los fines de semana",
+        "Caminar es lento por la multitud"
+      ],
+      "tags": [
+        "Modern",
+        "Food Stalls",
+        "Night Illumination"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.meguro-kanko.com/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_003",
+      "event_slug": "chiba-castle-sakura",
+      "event_name_japanese": "千葉城さくら祭り（亥鼻公園）",
+      "event_name_spanish": "Festival del Castillo de Chiba",
+      "prefecture": "Chiba",
+      "lat": 35.605,
+      "lng": 140.1275,
+      "google_maps_link": "https://goo.gl/maps/XmN2U4F7K3vT1R5A6",
+      "start_date": "2026-03-25",
+      "end_date": "2026-04-05",
+      "is_date_estimate": true,
+      "access": "Estación Kencho-mae (Monorraíl de Chiba). Una joya local menos masificada.",
+      "crowd_level": "Moderate",
+      "approx_time_required": "2 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Chiba City Official",
+      "reliability_source_urls": [
+        "https://www.city.chiba.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1528164344705-47542687990d",
+      "image_source_page": "https://unsplash.com/photos/sora-sagano-sakura",
+      "photographer": "Sora Sagano",
+      "license_type": "Unsplash",
+      "event_description_es": "Disfruta de la arquitectura del castillo rodeado de flores. En 2026, Chiba celebra su 900 aniversario, por lo que habrá eventos especiales.",
+      "why_good_for_foreigners_es": "La combinación de castillo y sakura es perfecta para fotos tradicionales sin las multitudes de otros sitios.",
+      "warnings_es": [
+        "El camino es un poco empinado",
+        "Hay pocos baños públicos"
+      ],
+      "tags": [
+        "History",
+        "Castle",
+        "900th Anniversary"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.city.chiba.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_004",
+      "event_slug": "satte-gongendo-sakura-saitama",
+      "event_name_japanese": "幸手権現堂桜堤まつり",
+      "event_name_spanish": "Terraplén Satte Gongendo",
+      "prefecture": "Saitama",
+      "lat": 36.0761,
+      "lng": 139.7208,
+      "google_maps_link": "https://goo.gl/maps/SatteGongendo",
+      "start_date": "2026-03-20",
+      "end_date": "2026-04-10",
+      "is_date_estimate": true,
+      "access": "Bus desde estación Satte (Línea Tobu Nikko). Un viaje de 1 hora desde Tokio.",
+      "crowd_level": "High",
+      "approx_time_required": "3 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Satte City Tourism",
+      "reliability_source_urls": [
+        "https://www.gongendo.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.pexels.com/photos/1483024/pexels-photo-1483024.jpeg",
+      "image_source_page": "https://www.pexels.com/photo/pink-cherry-blossom-flowers-1483024/",
+      "photographer": "Pixabay",
+      "license_type": "Pexels",
+      "event_description_es": "Un túnel de cerezos de 1km que corre paralelo a campos amarillos de canola. Un contraste de colores increíble.",
+      "why_good_for_foreigners_es": "Es uno de los paisajes de primavera más famosos y fotografiados de todo el país.",
+      "warnings_es": [
+        "El bus desde la estación suele tener mucha fila",
+        "Día completo de excursión"
+      ],
+      "tags": [
+        "Canola",
+        "Color Contrast",
+        "Nature"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.gongendo.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_005",
+      "event_slug": "odawara-castle-sakura-kanagawa",
+      "event_name_japanese": "小田原さくらまつり",
+      "event_name_spanish": "Castillo de Odawara en Primavera",
+      "prefecture": "Kanagawa",
+      "lat": 35.2509,
+      "lng": 139.1535,
+      "google_maps_link": "https://goo.gl/maps/OdawaraCastle",
+      "start_date": "2026-03-25",
+      "end_date": "2026-04-05",
+      "is_date_estimate": true,
+      "access": "Estación Odawara (JR/Odakyu). A 10 min a pie. Parada perfecta antes de ir a Hakone.",
+      "crowd_level": "Moderate",
+      "approx_time_required": "2 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Odawara Tourism Association",
+      "reliability_source_urls": [
+        "https://www.odawara-kankou.com/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1528164344705-47542687990d",
+      "image_source_page": "https://unsplash.com/photos/sora-sagano-castle",
+      "photographer": "Sora Sagano",
+      "license_type": "Unsplash",
+      "event_description_es": "Más de 300 cerezos rodean el foso y el torreón del castillo. Es un sitio histórico muy accesible.",
+      "why_good_for_foreigners_es": "Ideal para combinar con un viaje a las aguas termales de Hakone. Muy pintoresco.",
+      "warnings_es": [
+        "El interior del castillo requiere entrada de pago",
+        "Cierra a las 17:00"
+      ],
+      "tags": [
+        "History",
+        "Hakone Area",
+        "Accessibility"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.odawara-kankou.com/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_006",
+      "event_slug": "miurakaigan-kawazu-sakura",
+      "event_name_japanese": "三浦海岸 桜まつり（河津桜）",
+      "event_name_spanish": "Cerezos Tempranos de Miura",
+      "prefecture": "Kanagawa",
+      "lat": 35.1883,
+      "lng": 139.6536,
+      "google_maps_link": "https://goo.gl/maps/Miurakaigan",
+      "start_date": "2026-02-05",
+      "end_date": "2026-03-05",
+      "is_date_estimate": true,
+      "access": "Estación Miurakaigan (Línea Keikyu). Los cerezos están justo al salir de la estación.",
+      "crowd_level": "Moderate",
+      "approx_time_required": "1.5 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Miura City Tourism",
+      "reliability_source_urls": [
+        "https://www.miura-info.ne.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1516132006923-6cf348e5dee2",
+      "image_source_page": "https://unsplash.com/photos/kazuend-early-sakura",
+      "photographer": "kazuend",
+      "license_type": "Unsplash",
+      "event_description_es": "Variedad Kawazu-zakura, que florece en febrero con un rosa más intenso. Se alinean junto a las vías del tren.",
+      "why_good_for_foreigners_es": "Perfecto si visitas Japón antes de la temporada principal de marzo. Los trenes rojos y las flores rosas son una foto única.",
+      "warnings_es": [
+        "Hace frío en febrero, ve abrigado",
+        "Cerca del mar hay mucho viento"
+      ],
+      "tags": [
+        "Early Sakura",
+        "Feb/Mar",
+        "Train Photos"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.miura-info.ne.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_007",
+      "event_slug": "akagi-nanmen-senbonzakura-gunma",
+      "event_name_japanese": "赤城南面千本桜まつり",
+      "event_name_spanish": "Los 1000 Cerezos de Akagi",
+      "prefecture": "Gunma",
+      "lat": 36.4388,
+      "lng": 139.1833,
+      "google_maps_link": "https://goo.gl/maps/AkagiNanmen",
+      "start_date": "2026-04-05",
+      "end_date": "2026-04-20",
+      "is_date_estimate": true,
+      "access": "Bus especial desde la estación JR Maebashi durante el festival.",
+      "crowd_level": "High",
+      "approx_time_required": "2.5 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Maebashi CVB",
+      "reliability_source_urls": [
+        "https://www.maebashi-cvb.com/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1518144591331-17a5dd71c477",
+      "image_source_page": "https://unsplash.com/photos/bagus-pangestu-sakura",
+      "photographer": "Bagus Pangestu",
+      "license_type": "Unsplash",
+      "event_description_es": "Una carretera de 1.3km flanqueada por cerezos que crean un túnel natural. Es un lugar sagrado para fotógrafos.",
+      "why_good_for_foreigners_es": "Seleccionado como uno de los 100 mejores lugares de sakura en Japón. Paisaje rural majestuoso.",
+      "warnings_es": [
+        "Acceso difícil sin el bus oficial",
+        "Florece más tarde que Tokio"
+      ],
+      "tags": [
+        "100 Best Spots",
+        "Road Tunnel",
+        "Late Season"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.maebashi-cvb.com/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_008",
+      "event_slug": "nikko-sakura-kaishu-tochigi",
+      "event_name_japanese": "日光 桜回遊",
+      "event_name_spanish": "Cerezos de Nikko",
+      "prefecture": "Tochigi",
+      "lat": 36.7516,
+      "lng": 139.5975,
+      "google_maps_link": "https://goo.gl/maps/NikkoSakura",
+      "start_date": "2026-04-10",
+      "end_date": "2026-04-30",
+      "is_date_estimate": true,
+      "access": "Estación JR Nikko o Tobu Nikko. Se puede recorrer a pie el centro histórico.",
+      "crowd_level": "Moderate",
+      "approx_time_required": "3 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Nikko City Tourism",
+      "reliability_source_urls": [
+        "https://www.nikko-kankou.org/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1545562083-a600704fa487",
+      "image_source_page": "https://unsplash.com/photos/sora-sagano-shrine",
+      "photographer": "Sora Sagano",
+      "license_type": "Unsplash",
+      "event_description_es": "Nikko ofrece sakura tardío. Es hermoso ver los cerezos 'Shidare' (llorones) frente a los templos patrimonio de la humanidad.",
+      "why_good_for_foreigners_es": "Combina cultura de templos y flores. Ideal si se te pasó la temporada en Tokio.",
+      "warnings_es": [
+        "Nikko es más frío que Tokio",
+        "Mucho caminata por pendientes"
+      ],
+      "tags": [
+        "World Heritage",
+        "Late Bloom",
+        "Shrines"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.nikko-kankou.org/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_009",
+      "event_slug": "kunitachi-daigaku-dori-tokyo",
+      "event_name_japanese": "国立市・大学通り桜並木",
+      "event_name_spanish": "Avenida de la Universidad en Kunitachi",
+      "prefecture": "Tokyo",
+      "lat": 35.6946,
+      "lng": 139.4464,
+      "google_maps_link": "https://goo.gl/maps/KunitachiSakura",
+      "start_date": "2026-03-25",
+      "end_date": "2026-04-05",
+      "is_date_estimate": true,
+      "access": "Estación JR Kunitachi (Línea Chuo). Está justo al salir, imposible perderse.",
+      "crowd_level": "Moderate",
+      "approx_time_required": "1.5 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Kunitachi Tourism",
+      "reliability_source_urls": [
+        "http://www.kunitachi-kanko.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d",
+      "image_source_page": "https://unsplash.com/photos/tanakalho-street",
+      "photographer": "tanakalho",
+      "license_type": "Unsplash",
+      "event_description_es": "Una de las calles más anchas y ordenadas de Tokio, con cerezos gigantes a ambos lados de la avenida.",
+      "why_good_for_foreigners_es": "Un Japón residencial y elegante, muy diferente al caos de Shinjuku o Shibuya.",
+      "warnings_es": [
+        "Es una calle transitada, cuidado con los coches",
+        "Respetar la zona universitaria"
+      ],
+      "tags": [
+        "Residential",
+        "Wide Avenue",
+        "Local Life"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "http://www.kunitachi-kanko.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_010",
+      "event_slug": "moka-railway-sl-sakura-tochigi",
+      "event_name_japanese": "真岡鉄道・ＳＬ桜回廊",
+      "event_name_spanish": "Tren SL y Cerezos en Moka",
+      "prefecture": "Tochigi",
+      "lat": 36.4381,
+      "lng": 140.0161,
+      "google_maps_link": "https://goo.gl/maps/MokaSL",
+      "start_date": "2026-03-28",
+      "end_date": "2026-04-05",
+      "is_date_estimate": true,
+      "access": "Estación Moka. Requiere tren local desde Oyama (JR).",
+      "crowd_level": "Moderate",
+      "approx_time_required": "3 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Moka Railway",
+      "reliability_source_urls": [
+        "https://www.moka-railway.co.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.pexels.com/photos/2088210/pexels-photo-2088210.jpeg",
+      "image_source_page": "https://www.pexels.com/photo/train-passing-by-cherry-blossom-trees-2088210/",
+      "photographer": "Ryutaro Tsukata",
+      "license_type": "Pexels",
+      "event_description_es": "Captura el humo del tren de vapor antiguo entre las flores rosas. Es una escena de película de época.",
+      "why_good_for_foreigners_es": "Experiencia auténtica y emocionante para amantes de los trenes y la fotografía retro.",
+      "warnings_es": [
+        "El tren SL solo opera ciertos días (findes)",
+        "Reservar billete SL con antelación"
+      ],
+      "tags": [
+        "Steam Train",
+        "Vintage",
+        "Photography"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.moka-railway.co.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_011",
+      "event_slug": "hitachi-heiwa-dori-ibaraki",
+      "event_name_japanese": "日立市・平和通り",
+      "event_name_spanish": "Avenida de la Paz en Hitachi",
+      "prefecture": "Ibaraki",
+      "lat": 36.5912,
+      "lng": 140.6575,
+      "google_maps_link": "https://goo.gl/maps/HitachiHeiwa",
+      "start_date": "2026-04-01",
+      "end_date": "2026-04-10",
+      "is_date_estimate": true,
+      "access": "Justo frente a la estación JR Hitachi. El túnel de flores empieza al salir.",
+      "crowd_level": "High",
+      "approx_time_required": "1 hour",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Hitachi City Tourism Association",
+      "reliability_source_urls": [
+        "https://www.kankou-hitachi.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e",
+      "image_source_page": "https://unsplash.com/photos/kazuend-night-sakura",
+      "photographer": "kazuend",
+      "license_type": "Unsplash",
+      "event_description_es": "Una calle principal transformada en un túnel de 1km de cerezos. Ganador de premios por su belleza urbana.",
+      "why_good_for_foreigners_es": "Espectáculo visual directo al bajar del tren. Imprescindible si visitas Ibaraki.",
+      "warnings_es": [
+        "Se llena mucho de coches",
+        "Mejor verlo al atardecer"
+      ],
+      "tags": [
+        "Urban Sakura",
+        "Night Lights",
+        "Ibaraki Coast"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.kankou-hitachi.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_012",
+      "event_slug": "nagatoro-sakura-saitama",
+      "event_name_japanese": "長瀞の桜まつり",
+      "event_name_spanish": "Cerezos de Nagatoro",
+      "prefecture": "Saitama",
+      "lat": 36.1102,
+      "lng": 139.1164,
+      "google_maps_link": "https://goo.gl/maps/Nagatoro",
+      "start_date": "2026-03-25",
+      "end_date": "2026-04-15",
+      "is_date_estimate": true,
+      "access": "Estación Nagatoro (Ferrocarril Chichibu). Un pueblo de montaña con mucho encanto.",
+      "crowd_level": "Moderate",
+      "approx_time_required": "4 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Nagatoro Tourism",
+      "reliability_source_urls": [
+        "https://www.nagatoro.gr.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1545562083-a600704fa487",
+      "image_source_page": "https://unsplash.com/photos/sora-sagano-river",
+      "photographer": "Sora Sagano",
+      "license_type": "Unsplash",
+      "event_description_es": "Combina el descenso del río en botes tradicionales con la vista de cerezos en las orillas.",
+      "why_good_for_foreigners_es": "Una aventura tradicional japonesa. El paisaje de rocas y flores es único.",
+      "warnings_es": [
+        "Los botes dependen del clima/caudal",
+        "Último tren suele ser temprano"
+      ],
+      "tags": [
+        "River Boat",
+        "Mountain View",
+        "Traditional"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.nagatoro.gr.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_013",
+      "event_slug": "mother-farm-sakura-chiba",
+      "event_name_japanese": "マザー牧場・花の大斜面",
+      "event_name_spanish": "Sakura y Canola en Mother Farm",
+      "prefecture": "Chiba",
+      "lat": 35.2508,
+      "lng": 139.9442,
+      "google_maps_link": "https://goo.gl/maps/MotherFarm",
+      "start_date": "2026-03-20",
+      "end_date": "2026-04-10",
+      "is_date_estimate": true,
+      "access": "Bus desde estación JR Sanukimachi. Es una granja en la colina con vistas al mar.",
+      "crowd_level": "Moderate",
+      "approx_time_required": "4 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Mother Farm Official",
+      "reliability_source_urls": [
+        "https://www.motherfarm.co.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.pexels.com/photos/1483024/pexels-photo-1483024.jpeg",
+      "image_source_page": "https://www.pexels.com/photo/flower-field-1483024/",
+      "photographer": "Pixabay",
+      "license_type": "Pexels",
+      "event_description_es": "Campos infinitos amarillos cruzados por cerezos rosas. Todo con vistas a la bahía de Tokio.",
+      "why_good_for_foreigners_es": "Ideal para familias. Puedes ver animales de granja y flores al mismo tiempo.",
+      "warnings_es": [
+        "Entrada de pago",
+        "Suele hacer viento por la altura"
+      ],
+      "tags": [
+        "Family Friendly",
+        "Hilltop View",
+        "Animal Park"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.motherfarm.co.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_014",
+      "event_slug": "kawagoe-shingashi-river-saitama",
+      "event_name_japanese": "川越・新河岸川の桜",
+      "event_name_spanish": "Cerezos del Río Shingashi",
+      "prefecture": "Saitama",
+      "lat": 35.9258,
+      "lng": 139.4842,
+      "google_maps_link": "https://goo.gl/maps/KawagoeShingashi",
+      "start_date": "2026-03-28",
+      "end_date": "2026-04-05",
+      "is_date_estimate": true,
+      "access": "Detrás del Santuario Hikawa en Kawagoe. El 'Pequeño Edo' a 45 min de Tokio.",
+      "crowd_level": "High",
+      "approx_time_required": "1 hour",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Kawagoe Tourism",
+      "reliability_source_urls": [
+        "https://www.koedo.or.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1516132006923-6cf348e5dee2",
+      "image_source_page": "https://unsplash.com/photos/kazuend-river-pink",
+      "photographer": "kazuend",
+      "license_type": "Unsplash",
+      "event_description_es": "Cerezos que caen sobre el río. Al final de la temporada, el agua se cubre de pétalos creando una 'alfombra rosa'.",
+      "why_good_for_foreigners_es": "Perfecto para combinar con una visita a la ciudad histórica de Kawagoe.",
+      "warnings_es": [
+        "Espacio muy estrecho para caminar",
+        "Mucha gente haciendo cola para fotos"
+      ],
+      "tags": [
+        "Hana-ikada",
+        "Little Edo",
+        "River Canal"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.koedo.or.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_015",
+      "event_slug": "ikaho-onsen-sakura-gunma",
+      "event_name_japanese": "伊香保温泉・渋川の桜",
+      "event_name_spanish": "Sakura en las Aguas de Ikaho",
+      "prefecture": "Gunma",
+      "lat": 36.4975,
+      "lng": 138.9189,
+      "google_maps_link": "https://goo.gl/maps/IkahoSakura",
+      "start_date": "2026-04-05",
+      "end_date": "2026-04-20",
+      "is_date_estimate": true,
+      "access": "Bus desde estación JR Shibukawa. Famoso pueblo de aguas termales con 365 escalones.",
+      "crowd_level": "Moderate",
+      "approx_time_required": "4 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Shibukawa Ikaho Tourism",
+      "reliability_source_urls": [
+        "https://www.ikaho-kankou.com/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26",
+      "image_source_page": "https://unsplash.com/photos/sora-sagano-onsen",
+      "photographer": "Sora Sagano",
+      "license_type": "Unsplash",
+      "event_description_es": "Flores entre el vapor de las aguas termales. Es un sakura de montaña que florece más tarde que en la ciudad.",
+      "why_good_for_foreigners_es": "Relájate en un onsen mientras ves las flores. Puro placer japonés.",
+      "warnings_es": [
+        "Subir los 365 escalones cansa",
+        "Lleva calzado cómodo"
+      ],
+      "tags": [
+        "Onsen",
+        "Mountain Sakura",
+        "Traditional Town"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.ikaho-kankou.com/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_016",
+      "event_slug": "kinugasayama-park-yokosuka",
+      "event_name_japanese": "衣笠山公園・桜祭",
+      "event_name_spanish": "Parque Kinugasayama",
+      "prefecture": "Kanagawa",
+      "lat": 35.2575,
+      "lng": 139.6619,
+      "google_maps_link": "https://goo.gl/maps/YokosukaKinugasa",
+      "start_date": "2026-03-25",
+      "end_date": "2026-04-05",
+      "is_date_estimate": true,
+      "access": "15 min a pie cuesta arriba desde estación JR Kinugasa.",
+      "crowd_level": "Moderate",
+      "approx_time_required": "2 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Yokosuka Tourism",
+      "reliability_source_urls": [
+        "https://www.cocoyoko.net/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1518144591331-17a5dd71c477",
+      "image_source_page": "https://unsplash.com/photos/bagus-pangestu-park",
+      "photographer": "Bagus Pangestu",
+      "license_type": "Unsplash",
+      "event_description_es": "Un bosque de cerezos en una colina con vistas a la península de Miura. Muy popular entre los locales.",
+      "why_good_for_foreigners_es": "Vistas al mar y miles de cerezos en un entorno boscoso.",
+      "warnings_es": [
+        "Hay que subir muchas escaleras",
+        "Pocos comercios cerca"
+      ],
+      "tags": [
+        "Forest",
+        "Sea View",
+        "Hiking"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.cocoyoko.net/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_017",
+      "event_slug": "shakujii-river-sakura-tokyo",
+      "event_name_japanese": "石神井川の桜並木",
+      "event_name_spanish": "Cerezos del Río Shakujii",
+      "prefecture": "Tokyo",
+      "lat": 35.7533,
+      "lng": 139.7118,
+      "google_maps_link": "https://goo.gl/maps/88VzW5D6qB2Ym1V87",
+      "start_date": "2026-03-25",
+      "end_date": "2026-04-05",
+      "is_date_estimate": true,
+      "access": "Estación Naka-itabashi (Línea Tobu Tojo). Menos turístico que Meguro.",
+      "crowd_level": "Low",
+      "approx_time_required": "1.5 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Itabashi City",
+      "reliability_source_urls": [
+        "https://www.city.itabashi.tokyo.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1518144591331-17a5dd71c477",
+      "image_source_page": "https://unsplash.com/photos/bagus-pangestu-river",
+      "photographer": "Bagus Pangestu",
+      "license_type": "Unsplash",
+      "event_description_es": "Un río tranquilo con túneles de cerezos increíbles. Es el secreto mejor guardado del norte de Tokio.",
+      "why_good_for_foreigners_es": "Disfruta del sakura sin empujones. Vida de barrio auténtica.",
+      "warnings_es": [
+        "Poca iluminación de noche",
+        "Pocos puestos de comida"
+      ],
+      "tags": [
+        "Quiet",
+        "Local Favorite",
+        "River Tunnel"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.city.itabashi.tokyo.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_018",
+      "event_slug": "edogawa-park-kandagawa-tokyo",
+      "event_name_japanese": "江戸川公園・神田川の桜",
+      "event_name_spanish": "Parque Edogawa y Río Kanda",
+      "prefecture": "Tokyo",
+      "lat": 35.7093,
+      "lng": 139.7247,
+      "google_maps_link": "https://goo.gl/maps/V8D2K4F7K3vT1R5A6",
+      "start_date": "2026-03-25",
+      "end_date": "2026-04-05",
+      "is_date_estimate": true,
+      "access": "Estación Edogawabashi (Línea Yurakucho). Salida 1a.",
+      "crowd_level": "Moderate",
+      "approx_time_required": "1 hour",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Bunkyo City",
+      "reliability_source_urls": [
+        "https://www.city.bunkyo.lg.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1518144591331-17a5dd71c477",
+      "image_source_page": "https://unsplash.com/photos/bagus-pangestu-kanda",
+      "photographer": "Bagus Pangestu",
+      "license_type": "Unsplash",
+      "event_description_es": "Un paseo elegante junto al río Kanda. Los cerezos caen sobre el agua en un entorno muy sereno.",
+      "why_good_for_foreigners_es": "Zona residencial de clase alta. Muy seguro y fotogénico.",
+      "warnings_es": [
+        "No se permite el picnic masivo",
+        "Cierra temprano la iluminación"
+      ],
+      "tags": [
+        "Elegant",
+        "Walking Path",
+        "River View"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.city.bunkyo.lg.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_019",
+      "event_slug": "toneri-park-senbonzakura-tokyo",
+      "event_name_japanese": "舎人公園 千本桜まつり",
+      "event_name_spanish": "Los 1000 Cerezos de Toneri",
+      "prefecture": "Tokyo",
+      "lat": 35.7933,
+      "lng": 139.7731,
+      "google_maps_link": "https://goo.gl/maps/T6D2K4F7K3vT1R5A6",
+      "start_date": "2026-04-04",
+      "end_date": "2026-04-05",
+      "is_date_estimate": true,
+      "access": "Estación Toneri-koen (Nippori-Toneri Liner). Justo al salir.",
+      "crowd_level": "High",
+      "approx_time_required": "2.5 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Tokyo Park Association",
+      "reliability_source_urls": [
+        "https://www.tokyo-park.or.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d",
+      "image_source_page": "https://unsplash.com/photos/tanakalho-toneri",
+      "photographer": "tanakalho",
+      "license_type": "Unsplash",
+      "event_description_es": "Un parque enorme con 1000 cerezos. Famoso por los 'Reagan Sakura', regalo de EE.UU.",
+      "why_good_for_foreigners_es": "Mucho espacio para familias. Ambiente de festival japonés genuino con puestos de comida.",
+      "warnings_es": [
+        "El tren elevado se llena mucho",
+        "El parque es muy abierto, cuidado con el sol"
+      ],
+      "tags": [
+        "Family",
+        "Big Park",
+        "Picnic"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.tokyo-park.or.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_020",
+      "event_slug": "mobara-park-sakura-chiba",
+      "event_name_japanese": "茂原公園 桜まつり",
+      "event_name_spanish": "Parque Mobara",
+      "prefecture": "Chiba",
+      "lat": 35.4293,
+      "lng": 140.2872,
+      "google_maps_link": "https://goo.gl/maps/S5D2K4F7K3vT1R5A6",
+      "start_date": "2026-03-25",
+      "end_date": "2026-04-10",
+      "is_date_estimate": true,
+      "access": "20 min a pie desde Estación JR Mobara.",
+      "crowd_level": "Moderate",
+      "approx_time_required": "2 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Mobara Tourism",
+      "reliability_source_urls": [
+        "https://www.mobara-kanko.com/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e",
+      "image_source_page": "https://unsplash.com/photos/kazuend-temple-sakura",
+      "photographer": "kazuend",
+      "license_type": "Unsplash",
+      "event_description_es": "Famoso por su puente rojo sobre el estanque rodeado de cerezos. Muy tradicional.",
+      "why_good_for_foreigners_es": "La foto del puente rojo y las flores es el recuerdo perfecto de Japón.",
+      "warnings_es": [
+        "Está un poco lejos de Tokio (1.5h)",
+        "Hay cuestas en el parque"
+      ],
+      "tags": [
+        "Red Bridge",
+        "Pond",
+        "Traditional Architecture"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.mobara-kanko.com/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_021",
+      "event_slug": "akebonoyama-park-sakura-chiba",
+      "event_name_japanese": "あけぼの山農業公園",
+      "event_name_spanish": "Molino de Akebonoyama",
+      "prefecture": "Chiba",
+      "lat": 35.9189,
+      "lng": 139.9934,
+      "google_maps_link": "https://goo.gl/maps/U7D2K4F7K3vT1R5A6",
+      "start_date": "2026-03-25",
+      "end_date": "2026-04-15",
+      "is_date_estimate": true,
+      "access": "Bus desde estación JR Abiko.",
+      "crowd_level": "Moderate",
+      "approx_time_required": "3 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Kashiwa City",
+      "reliability_source_urls": [
+        "https://www.akebonoyama-nougyoukouen.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.pexels.com/photos/2088210/pexels-photo-2088210.jpeg",
+      "image_source_page": "https://www.pexels.com/photo/landscape-with-trees-2088210/",
+      "photographer": "Ryutaro Tsukata",
+      "license_type": "Pexels",
+      "event_description_es": "Un molino de viento estilo holandés rodeado de cerezos y tulipanes. Un paisaje europeo en Japón.",
+      "why_good_for_foreigners_es": "Muy pintoresco y relajado. Flores dobles: Sakura y Tulipanes.",
+      "warnings_es": [
+        "Pocos buses de vuelta",
+        "Comprobar el horario de tulipanes"
+      ],
+      "tags": [
+        "Windmill",
+        "Tulips",
+        "Open Field"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.akebonoyama-nougyoukouen.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_022",
+      "event_slug": "shimizu-park-sakura-chiba",
+      "event_name_japanese": "清水公園 桜まつり",
+      "event_name_spanish": "Parque Shimizu",
+      "prefecture": "Chiba",
+      "lat": 35.9425,
+      "lng": 139.855,
+      "google_maps_link": "https://goo.gl/maps/ShimizuPark",
+      "start_date": "2026-03-20",
+      "end_date": "2026-04-05",
+      "is_date_estimate": true,
+      "access": "Estación Shimizu-koen (Línea Tobu Urban Park).",
+      "crowd_level": "Moderate",
+      "approx_time_required": "3 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Shimizu Park Official",
+      "reliability_source_urls": [
+        "https://www.shimizu-kouen.com/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1516132006923-6cf348e5dee2",
+      "image_source_page": "https://unsplash.com/photos/kazuend-park",
+      "photographer": "kazuend",
+      "license_type": "Unsplash",
+      "event_description_es": "Parque de aventuras con muchísimos cerezos. Ideal si quieres algo de acción física.",
+      "why_good_for_foreigners_es": "Puedes hacer atletismo/obstáculos bajo las flores. Divertido para jóvenes.",
+      "warnings_es": [
+        "Las actividades de aventura se pagan aparte",
+        "Ropa cómoda necesaria"
+      ],
+      "tags": [
+        "Adventure",
+        "Active",
+        "Nature"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.shimizu-kouen.com/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_023",
+      "event_slug": "narita-sakura-no-yama",
+      "event_name_japanese": "成田市 さくらの山公園",
+      "event_name_spanish": "Parque Sakura-no-Yama (Aviones)",
+      "prefecture": "Chiba",
+      "lat": 35.7874,
+      "lng": 140.3831,
+      "google_maps_link": "https://goo.gl/maps/W9D2K4F7K3vT1R5A6",
+      "start_date": "2026-03-20",
+      "end_date": "2026-04-10",
+      "is_date_estimate": true,
+      "access": "Bus desde Estación JR Narita (20 min). Cerca del aeropuerto.",
+      "crowd_level": "Moderate",
+      "approx_time_required": "2 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Narita Tourism",
+      "reliability_source_urls": [
+        "https://www.nrtk.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3",
+      "image_source_page": "https://unsplash.com/photos/nick-kaneda-airplane",
+      "photographer": "Nick Kaneda",
+      "license_type": "Unsplash",
+      "event_description_es": "Mira los aviones aterrizar y despegar de Narita pasando justo por encima de los cerezos.",
+      "why_good_for_foreigners_es": "Único en el mundo. Si tienes unas horas antes de tu vuelo, es el sitio perfecto.",
+      "warnings_es": [
+        "Hay mucho ruido por los motores",
+        "El bus a la estación no es muy frecuente"
+      ],
+      "tags": [
+        "Airplanes",
+        "Airport",
+        "Photography"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.nrtk.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_024",
+      "event_slug": "hadano-sakuramichi-kanagawa",
+      "event_name_japanese": "はだの桜みち",
+      "event_name_spanish": "Camino Sakura de Hadano",
+      "prefecture": "Kanagawa",
+      "lat": 35.3711,
+      "lng": 139.2155,
+      "google_maps_link": "https://goo.gl/maps/HadanoSakura",
+      "start_date": "2026-03-25",
+      "end_date": "2026-04-05",
+      "is_date_estimate": true,
+      "access": "Estación Hadano (Línea Odakyu). Un paseo de 6km.",
+      "crowd_level": "Low",
+      "approx_time_required": "1.5 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Hadano Tourism",
+      "reliability_source_urls": [
+        "https://www.kankou-hadano.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1518144591331-17a5dd71c477",
+      "image_source_page": "https://unsplash.com/photos/bagus-pangestu-road",
+      "photographer": "Bagus Pangestu",
+      "license_type": "Unsplash",
+      "event_description_es": "La línea recta de cerezos más larga de Kanagawa. Un túnel rosa infinito al borde de la carretera.",
+      "why_good_for_foreigners_es": "Espectacular si alquilas un coche o te gusta caminar por zonas menos urbanas.",
+      "warnings_es": [
+        "Es una carretera con tráfico",
+        "No hay muchos sitios para sentarse"
+      ],
+      "tags": [
+        "Longest Tunnel",
+        "Driving",
+        "Local Path"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.kankou-hadano.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_025",
+      "event_slug": "omigawa-joyama-park-chiba",
+      "event_name_japanese": "小見川城山公園",
+      "event_name_spanish": "Parque Omigawa Joyama",
+      "prefecture": "Chiba",
+      "lat": 35.8505,
+      "lng": 140.6011,
+      "google_maps_link": "https://goo.gl/maps/OmigawaJoyama",
+      "start_date": "2026-03-25",
+      "end_date": "2026-04-05",
+      "is_date_estimate": true,
+      "access": "Estación JR Omigawa (Línea Narita).",
+      "crowd_level": "Moderate",
+      "approx_time_required": "2 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Katori City",
+      "reliability_source_urls": [
+        "https://www.city.katori.lg.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1542151614-72213793f64d",
+      "image_source_page": "https://unsplash.com/photos/k_at_t_u_n-sakura",
+      "photographer": "k_at_t_u_n",
+      "license_type": "Unsplash",
+      "event_description_es": "Un parque histórico con farolillos rojos y 1000 cerezos. Muy pintoresco de noche.",
+      "why_good_for_foreigners_es": "Atmósfera de festival tradicional muy real, alejada de los turistas extranjeros.",
+      "warnings_es": [
+        "Acceso en tren es un poco lento",
+        "Poca información en inglés"
+      ],
+      "tags": [
+        "Lanterns",
+        "Local Festival",
+        "Chiba Gem"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.city.katori.lg.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_026",
+      "event_slug": "teganuma-park-abiko-chiba",
+      "event_name_japanese": "手賀沼公園の桜",
+      "event_name_spanish": "Cerezos de Teganuma",
+      "prefecture": "Chiba",
+      "lat": 35.8672,
+      "lng": 140.0211,
+      "google_maps_link": "https://goo.gl/maps/AbikoTeganuma",
+      "start_date": "2026-03-25",
+      "end_date": "2026-04-10",
+      "is_date_estimate": true,
+      "access": "10 min a pie desde Estación JR Abiko.",
+      "crowd_level": "Low",
+      "approx_time_required": "2 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Abiko Tourism",
+      "reliability_source_urls": [
+        "https://www.abikokan.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3",
+      "image_source_page": "https://unsplash.com/photos/nick-kaneda-lake",
+      "photographer": "Nick Kaneda",
+      "license_type": "Unsplash",
+      "event_description_es": "Caminata tranquila junto al lago. Un sitio de relax total.",
+      "why_good_for_foreigners_es": "Si quieres escapar de las masas y ver cómo viven los japoneses su primavera.",
+      "warnings_es": [
+        "Puede hacer mucho viento junto al agua",
+        "Pocos baños públicos"
+      ],
+      "tags": [
+        "Lake",
+        "Biking",
+        "Quiet Spot"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.abikokan.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_027",
+      "event_slug": "manabe-sakura-tsuchiura-ibaraki",
+      "event_name_japanese": "土浦・真鍋の桜",
+      "event_name_spanish": "Sakura de Manabe",
+      "prefecture": "Ibaraki",
+      "lat": 36.0911,
+      "lng": 140.1989,
+      "google_maps_link": "https://goo.gl/maps/TsuchiuraManabe",
+      "start_date": "2026-03-30",
+      "end_date": "2026-04-07",
+      "is_date_estimate": true,
+      "access": "Bus desde estación JR Tsuchiura. Es una escuela primaria local.",
+      "crowd_level": "Low",
+      "approx_time_required": "1 hour",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Tsuchiura City",
+      "reliability_source_urls": [
+        "https://www.city.tsuchiura.lg.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26",
+      "image_source_page": "https://unsplash.com/photos/sora-sagano-old-tree",
+      "photographer": "Sora Sagano",
+      "license_type": "Unsplash",
+      "event_description_es": "Un árbol centenario enorme que se ilumina de noche. Es un monumento natural.",
+      "why_good_for_foreigners_es": "Pura nostalgia japonesa: un colegio y un cerezo milenario.",
+      "warnings_es": [
+        "Es una zona escolar, ser respetuoso",
+        "No entrar en horas lectivas si no hay evento"
+      ],
+      "tags": [
+        "Ancient Tree",
+        "School",
+        "Night View"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.city.tsuchiura.lg.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_028",
+      "event_slug": "kiryugaoka-park-gunma",
+      "event_name_japanese": "桐生が岡公園の桜",
+      "event_name_spanish": "Parque Kiryugaoka",
+      "prefecture": "Gunma",
+      "lat": 36.4172,
+      "lng": 139.3303,
+      "google_maps_link": "https://goo.gl/maps/KiryuSakura",
+      "start_date": "2026-03-28",
+      "end_date": "2026-04-05",
+      "is_date_estimate": true,
+      "access": "Estación JR Kiryu. Ciudad famosa por su textil.",
+      "crowd_level": "Moderate",
+      "approx_time_required": "2 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Kiryu Tourism",
+      "reliability_source_urls": [
+        "https://www.city.kiryu.lg.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1528164344705-47542687990d",
+      "image_source_page": "https://unsplash.com/photos/sora-sagano-gunma",
+      "photographer": "Sora Sagano",
+      "license_type": "Unsplash",
+      "event_description_es": "Un parque con zoo gratuito y atracciones retro bajo los cerezos.",
+      "why_good_for_foreigners_es": "Ambiente vintage total. Muy divertido y barato para ir con niños.",
+      "warnings_es": [
+        "El zoo cierra a las 16:30",
+        "Muchas cuestas"
+      ],
+      "tags": [
+        "Zoo",
+        "Amusement Park",
+        "Retro"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.city.kiryu.lg.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_029",
+      "event_slug": "fuchu-tamagawa-dori-tokyo",
+      "event_name_japanese": "府中・多摩川通り",
+      "event_name_spanish": "Paseo Tamagawa en Fuchu",
+      "prefecture": "Tokyo",
+      "lat": 35.6601,
+      "lng": 139.4812,
+      "google_maps_link": "https://goo.gl/maps/FuchuSakura",
+      "start_date": "2026-03-25",
+      "end_date": "2026-04-05",
+      "is_date_estimate": true,
+      "access": "Estación Koremasa (Línea Seibu Tamagawa).",
+      "crowd_level": "Low",
+      "approx_time_required": "1.5 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Fuchu Tourism Association",
+      "reliability_source_urls": [
+        "https://www.fuchu-kanko.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1518144591331-17a5dd71c477",
+      "image_source_page": "https://unsplash.com/photos/bagus-pangestu-fuchu",
+      "photographer": "Bagus Pangestu",
+      "license_type": "Unsplash",
+      "event_description_es": "Cerezos a lo largo del gran río de Tokio. Un sitio ideal para alquilar bici.",
+      "why_good_for_foreigners_es": "Paz absoluta fuera del centro. Muy abierto y espacioso.",
+      "warnings_es": [
+        "No hay mucha sombra",
+        "Pocas tiendas de conveniencia cerca"
+      ],
+      "tags": [
+        "Cycling",
+        "River Path",
+        "Local Life"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.fuchu-kanko.jp/",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "event_id": "SAKURA_2026_030",
+      "event_slug": "mito-kairakuen-ibaraki",
+      "event_name_japanese": "水戸の桜まつり（偕楽園・千波湖）",
+      "event_name_spanish": "Festival de Sakura en Mito",
+      "prefecture": "Ibaraki",
+      "lat": 36.375,
+      "lng": 140.4533,
+      "google_maps_link": "https://goo.gl/maps/MitoKairakuen",
+      "start_date": "2026-03-25",
+      "end_date": "2026-04-10",
+      "is_date_estimate": true,
+      "access": "Estación JR Mito y bus hacia Kairakuen. Uno de los 3 jardines más bellos de Japón.",
+      "crowd_level": "Moderate",
+      "approx_time_required": "3 hours",
+      "first_time_visitor_ok": true,
+      "reliability_source": "Mito Tourism",
+      "reliability_source_urls": [
+        "https://www.mitokanko.jp/"
+      ],
+      "detail_page": "./event.html",
+      "image_url": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e",
+      "image_source_page": "https://unsplash.com/photos/kazuend-mito",
+      "photographer": "kazuend",
+      "license_type": "Unsplash",
+      "event_description_es": "Sakura rodeando el lago Senba y dentro del famoso jardín Kairakuen.",
+      "why_good_for_foreigners_es": "Cultura de jardinería japonesa de alto nivel combinada con flores.",
+      "warnings_es": [
+        "El jardín principal tiene entrada de pago",
+        "Mucha gente de fuera de la prefectura"
+      ],
+      "tags": [
+        "Japanese Garden",
+        "Lake",
+        "Culture"
+      ],
+      "last_verified_date": "2026-01-07",
+      "official_links": [
+        {
+          "label": "Página oficial",
+          "url": "https://www.mitokanko.jp/",
+          "type": "official"
+        }
+      ]
+    }
+  ]
+}

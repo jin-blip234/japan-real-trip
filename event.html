@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Evento | Japan Real Trip</title>
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="btn btn-ghost" href="./index.html">← Volver</a>
+    <div class="topbar-brand">Japan Real Trip</div>
+  </header>
+
+  <main class="container">
+    <article class="card event-article">
+      <div class="event-head">
+        <h1 id="eventTitle">—</h1>
+        <div class="event-meta" id="eventMeta">—</div>
+      </div>
+
+      <figure class="event-hero">
+        <img id="eventHeroImg" alt="" loading="lazy" />
+        <figcaption id="eventHeroCap" class="img-cap">—</figcaption>
+      </figure>
+
+      <section class="event-section">
+        <h2>Resumen</h2>
+        <p id="eventDesc">—</p>
+      </section>
+
+      <section class="event-section">
+        <h2>¿Por qué vale la pena para viajeros?</h2>
+        <p id="eventWhy">—</p>
+      </section>
+
+      <section class="event-section" id="warningsWrap" hidden>
+        <h2>Atención / Reglas</h2>
+        <ul id="warningsList" class="bullets"></ul>
+      </section>
+
+      <section class="event-section">
+        <h2>Información básica</h2>
+        <div class="info-grid" id="infoGrid"></div>
+      </section>
+
+      <section class="event-section">
+        <h2>Mapa</h2>
+        <div class="map-box">
+          <a id="mapsLink" class="btn" target="_blank" rel="noreferrer">Abrir en Google Maps</a>
+          <div class="map-note" id="mapNote">—</div>
+        </div>
+      </section>
+
+      <section class="event-section" id="officialWrap" hidden>
+        <h2>Fuentes oficiales</h2>
+        <ul id="officialList" class="links"></ul>
+      </section>
+
+      <section class="event-section">
+        <h2>Galería (toca para ampliar)</h2>
+        <div class="gallery" id="gallery"></div>
+      </section>
+
+      <div class="ad ad-large" aria-label="Publicidad">
+        <div class="ad-label">Publicidad</div>
+        <div class="ad-box">Espacio principal de anuncios (se integra luego)</div>
+      </div>
+
+      <section class="event-section small">
+        <h2>Verificación</h2>
+        <p class="muted" id="verifyNote">—</p>
+      </section>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="icon-btn lightbox-close" id="lightboxClose" aria-label="Cerrar">✕</button>
+    <img id="lightboxImg" alt="" />
+  </div>
+
+  <script src="./assets/event.js"></script>
+</body>
+</html>

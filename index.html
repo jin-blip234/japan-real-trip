@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Japan Real Trip</title>
+  <meta name="description" content="El Japón que disfrutan los japoneses, ahora para los viajeros." />
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-name">Japan Real Trip</div>
+      <div class="brand-copy">
+        <h1>El Japón que disfrutan los japoneses, ahora para los viajeros.</h1>
+        <p>Aquí no encontrarás solo los lugares turísticos típicos, sino un Japón sencillo, auténtico y cotidiano.</p>
+      </div>
+    </div>
+
+    <div class="hero-note">
+      <div class="hero-img" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls card">
+      <div class="controls-row">
+        <label class="control">
+          <span>Área (Prefectura)</span>
+          <select id="prefSelect">
+            <option value="ALL">Todas</option>
+          </select>
+        </label>
+
+        <div class="month-nav">
+          <button id="prevMonth" class="btn" type="button" aria-label="Mes anterior">←</button>
+          <div class="month-title" id="monthTitle">—</div>
+          <button id="nextMonth" class="btn" type="button" aria-label="Mes siguiente">→</button>
+        </div>
+
+        <button id="seasonCta" class="btn btn-ghost" type="button" title="(Próximo) Buscar por temporada">
+          Buscar por temporada
+        </button>
+      </div>
+
+      <div class="hint">
+        Toca un día con eventos para ver los detalles rápidos.
+      </div>
+    </section>
+
+    <section class="calendar card">
+      <div class="calendar-grid" id="calendarGrid" aria-label="Calendario"></div>
+    </section>
+
+    <section class="list card">
+      <div class="list-header">
+        <h2>Eventos del mes</h2>
+        <div class="list-sub" id="listSub">—</div>
+      </div>
+      <div id="monthList" class="month-list"></div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <div>
+          <div class="modal-title" id="modalTitle">—</div>
+          <div class="modal-sub" id="modalSub">—</div>
+        </div>
+        <button class="icon-btn" id="modalClose" type="button" aria-label="Cerrar">✕</button>
+      </div>
+
+      <div class="modal-body" id="modalBody"></div>
+
+      <div class="ad ad-small" aria-label="Publicidad">
+        <div class="ad-label">Publicidad</div>
+        <div class="ad-box">Espacio discreto para anuncios (se integra luego)</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>
